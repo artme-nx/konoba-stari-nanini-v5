@@ -1,0 +1,74 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-paper-100: #FBF3E3;
+  --primitive-color-paper-200: #F3E5C4;
+  --primitive-color-paper-300: #E8D3A3;
+  --primitive-color-paper-500: #CBAD78;
+  --primitive-color-paper-700: #93764C;
+  --primitive-color-walnut-500: #7A5636;
+  --primitive-color-walnut-700: #513422;
+  --primitive-color-walnut-800: #3A2413;
+  --primitive-color-walnut-900: #26160C;
+  --primitive-color-walnut-950: #1B1108;
+  --primitive-color-hearth-400: #C65A28;
+  --primitive-color-hearth-600: #A6431A;
+  --primitive-color-hearth-800: #6E2A0F;
+  --primitive-color-adriatic-400: #4E7C8C;
+  --primitive-color-adriatic-600: #345A68;
+  --primitive-color-adriatic-800: #1F3941;
+  --primitive-color-ink-700: #3B2A1C;
+  --primitive-color-ink-900: #241708;
+  --primitive-font-hand: var(--font-caveat), 'Caveat', cursive;
+  --primitive-font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --primitive-font-label: var(--font-geist-mono), 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 160ms;
+  --primitive-motion-duration-base: 280ms;
+  --primitive-motion-duration-flip: 760ms;
+  --primitive-motion-duration-settle: 420ms;
+  --primitive-motion-ease-toss: cubic-bezier(0.34, 1.2, 0.4, 1);
+  --primitive-motion-ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --primitive-tracking-hand: 0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #1B1108;
+  --foreground: #FBF3E3;
+  --card: #FBF3E3;
+  --card-foreground: #241708;
+  --card-line: #CBAD78;
+  --box: #3A2413;
+  --box-line: #7A5636;
+  --primary: #A6431A;
+  --primary-foreground: #FBF3E3;
+  --muted-foreground: #CBAD78;
+  --border: #513422;
+  --ring: #C65A28;
+  --radius: 0.375rem;
+  --hearth: #A6431A;
+  --hearth-dim: #6E2A0F;
+  --adriatic: #4E7C8C;
+  --ink: #241708;
+  --type-hand: var(--font-caveat), 'Caveat', cursive;
+  --type-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --type-label: var(--font-geist-mono), 'SF Mono', monospace;
+  --ease-toss: cubic-bezier(0.34, 1.2, 0.4, 1);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 160ms;
+  --duration-base: 280ms;
+  --duration-flip: 760ms;
+  --tracking-hand: 0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --box-wood-gradient: linear-gradient(155deg, #3A2413 0%, #26160C 55%, #1B1108 100%);
+  --box-inner-shadow: inset 0 12px 32px rgba(0,0,0,0.55), inset 0 -6px 18px rgba(0,0,0,0.4);
+  --card-shadow: 0 18px 40px rgba(15, 8, 2, 0.45), 0 2px 6px rgba(15, 8, 2, 0.3);
+  --card-title-size: clamp(2.4rem, 6vw, 4.2rem);
+}
